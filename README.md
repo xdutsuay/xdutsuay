@@ -11,8 +11,6 @@
     <img src="https://img.shields.io/github/followers/xdutsuay?label=Followers&style=social" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=xdutsuay.xdutsuay&left_color=gray&right_color=blue" alt="Profile visitors" />
-  &nbsp;
   <img src="https://img.shields.io/github/stars/xdutsuay?affiliations=OWNER&style=social" alt="Stars" />
 </p>
 
@@ -40,8 +38,10 @@ building_now:
 looking_for: Product-minded engineering roles at the data × AI edge
 ```
 
-I work at the intersection of **data platforms, cloud systems, and applied AI**.  
+I work at the intersection of **data platforms, cloud systems, and applied AI**.
 Most of my professional work is **pipelines, performance, reliability, and automation** — and my public repos explore **LLMs, local agents, and tools people can actually run**.
+
+In practice that means batch + incremental pipelines, schema-aware backup and lineage, performance-tuned Glue/Spark workloads, internal developer platforms, and LLM-driven utilities.
 
 ---
 
@@ -52,7 +52,7 @@ Most of my professional work is **pipelines, performance, reliability, and autom
     <td width="50%" valign="top">
       <h3><a href="https://github.com/xdutsuay/chidori">🗡️ chidori</a></h3>
       <p>Cross-platform native AI IDE — releases &amp; docs for a local-first coding agent.</p>
-      <p><code>ai</code> · <code>ide</code> · <code>llm</code></p>
+      <p><code>go</code> · <code>ai-ide</code> · <code>local-first</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/xdutsuay/chidori-nagasa">📱 chidori-nagasa</a></h3>
@@ -62,26 +62,26 @@ Most of my professional work is **pipelines, performance, reliability, and autom
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/xdutsuay/clip-studio">🎬 clip-studio</a></h3>
-      <p>Trending-audio clip finder + LinkedIn carousel war room (CLI + GUI).</p>
-      <p><code>python</code> · <code>cli</code> · <code>content-tools</code></p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/xdutsuay/shatrunZ">♟️ shatrunZ</a></h3>
       <p>9×9 chess variant with C UCI engine, web UI, and optional ML policy training.</p>
       <p><code>chess</code> · <code>uci</code> · <code>javascript</code></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/xdutsuay/mcu-git-chronology">🧬 mcu-git-chronology</a></h3>
+      <p>Explore MCU chronology and multiverse branches through Git history.</p>
+      <p><code>rust</code> · <code>git</code> · <code>education</code></p>
+    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/xdutsuay/kme41">🎬 kme41</a></h3>
+      <p>Local-first YouTube Shorts pipeline: plan, render, and narrate with Python + FFmpeg.</p>
+      <p><code>python</code> · <code>ffmpeg</code> · <code>content-tools</code></p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/xdutsuay/local-distributed-llm-lab">🕸️ local-distributed-llm-lab</a></h3>
       <p>Pool devices over LAN to share LLM inference and collaborative decisions.</p>
       <p><code>llm</code> · <code>distributed-systems</code> · <code>lan</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/xdutsuay/Agent-Observer">🔭 Agent-Observer</a></h3>
-      <p>TypeScript tooling to observe, inspect, and debug AI agent behavior live.</p>
-      <p><code>typescript</code> · <code>agents</code> · <code>observability</code></p>
     </td>
   </tr>
 </table>
@@ -97,6 +97,7 @@ Most of my professional work is **pipelines, performance, reliability, and autom
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Data & Compute
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -121,41 +122,8 @@ Most of my professional work is **pipelines, performance, reliability, and autom
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=xdutsuay&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xdutsuay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xdutsuay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&exclude_repo=organicmaps,moodle,llm-course,Antigravity-Manager,postiz-app-exo,sidebyside,SparkProgrammingInScala,AI-102-AIEngineer" alt="Top languages" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-salesp07.vercel.app/?user=xdutsuay&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xdutsuay&theme=tokyonight" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=xdutsuay&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xdutsuay&theme=tokyonight" alt="Repos per language" />
-</p>
-
----
-
-## 🧭 What I Build
-
-- Scalable **batch + incremental** data pipelines
-- Schema-aware backup, lineage, and reliability systems
-- Performance-tuned **Glue / Spark** workloads
-- Developer tools & internal platforms
-- **LLM-driven** utilities, local agents, and automation workflows
-
----
-
-## 🧠 Current Learning Tracks
-
-- LLM internals & system design
-- Vector workflows for data engineering
-- Go for backend & infra tooling
-- Advanced Spark / query optimization
-- Product-company interview prep
 
 ---
 
@@ -165,6 +133,14 @@ Most of my professional work is **pipelines, performance, reliability, and autom
   <a href="https://github.com/xdutsuay">
     <img src="https://img.shields.io/badge/GitHub-xdutsuay-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <!-- Add your own and delete these comments:
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE/">
+    <img src="https://img.shields.io/badge/LinkedIn-YOUR--HANDLE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:you@example.com">
+    <img src="https://img.shields.io/badge/Email-you@example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
 </p>
 
 <p align="center">
